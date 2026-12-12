@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://facelessmantalks.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -21,11 +21,11 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/_6gYZwMrDJw/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>The $2K Customer Who Forgot Your Name</video:title>
-      <video:description>Most people chase new customers and never ask how to get repeat customers. But one regular haircut customer is worth over $1,700 in five years, if they don't forget your name first.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/_6gYZwMrDJw</video:player_loc>
-      <video:publication_date>2026-12-08T18:44:35+00:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wOj4jhrWti0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Grinding Harder Kills Your Motivation</video:title>
+      <video:description>Most advice on how to get motivation back says the same thing: grind harder now, enjoy it later. One burned-out physicist did the opposite, and it led him to a Nobel Prize.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/wOj4jhrWti0</video:player_loc>
+      <video:publication_date>2026-12-11T22:32:03+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
