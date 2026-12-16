@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://facelessmantalks.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -21,11 +21,11 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/wOj4jhrWti0/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Why Grinding Harder Kills Your Motivation</video:title>
-      <video:description>Most advice on how to get motivation back says the same thing: grind harder now, enjoy it later. One burned-out physicist did the opposite, and it led him to a Nobel Prize.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/wOj4jhrWti0</video:player_loc>
-      <video:publication_date>2026-12-11T22:32:03+00:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EMK64e8YhEY/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Black Rifle Is Closing 12 Coffee Shops (It Wasn't Politics)</video:title>
+      <video:description>Everyone blames politics for Black Rifle Coffee closing 12 coffee shops. But the company's own reports point to something much quieter.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EMK64e8YhEY</video:player_loc>
+      <video:publication_date>2026-12-15T15:59:51+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
