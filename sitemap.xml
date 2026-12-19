@@ -20,6 +20,14 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/eJ1OkWOEYyw/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Toys R Us Is Back. But It's Not As We Remember Anymore</video:title>
+      <video:description>Toys R Us is back in about 160 stores this holiday season, and the sign looks just like you remember. Almost everything behind it changed.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/eJ1OkWOEYyw</video:player_loc>
+      <video:publication_date>2026-12-19T14:27:37+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/imYCFKuJqN0/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>The Smart Way to Buy a New Car Without Going Broke</video:title>
       <video:description>A longer car loan looks like the smart way to buy a new car: same car, smaller payments. But track every payment, and that &quot;breathing room&quot; costs about $3,500, before the expensive part even starts.</video:description>
@@ -44,15 +52,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/eUJ2X8L1vcg</video:player_loc>
       <video:duration>287</video:duration>
       <video:publication_date>2026-11-07T18:23:43+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/5zqM2YoHJ7s/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>When to Sell Stocks Never Answer With a Price</video:title>
-      <video:description>Knowing when to sell stocks seems simple: pick a price and wait for it. Yet bitcoin ETFs made 8.5% a year, while the average dollar people put in them lost almost 6% a year.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/5zqM2YoHJ7s</video:player_loc>
-      <video:duration>311</video:duration>
-      <video:publication_date>2026-11-21T18:33:48+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <!-- VIDEOS-SITEMAP:END -->
