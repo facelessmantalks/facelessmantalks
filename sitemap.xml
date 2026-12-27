@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://facelessmantalks.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,7 +16,8 @@
       <video:title>Black Rifle Is Closing 12 Coffee Shops (It Wasn't Politics)</video:title>
       <video:description>Everyone blames politics for Black Rifle Coffee closing 12 coffee shops. But the company's own reports point to something much quieter.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/EMK64e8YhEY</video:player_loc>
-      <video:publication_date>2026-12-15T15:59:51+00:00</video:publication_date>
+      <video:duration>611</video:duration>
+      <video:publication_date>2026-12-15T07:59:51-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -24,7 +25,8 @@
       <video:title>Toys R Us Is Back. But It's Not As We Remember Anymore</video:title>
       <video:description>Toys R Us is back in about 160 stores this holiday season, and the sign looks just like you remember. Almost everything behind it changed.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/eJ1OkWOEYyw</video:player_loc>
-      <video:publication_date>2026-12-19T14:27:37+00:00</video:publication_date>
+      <video:duration>566</video:duration>
+      <video:publication_date>2026-12-19T06:27:37-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -33,7 +35,7 @@
       <video:description>A longer car loan looks like the smart way to buy a new car: same car, smaller payments. But track every payment, and that &quot;breathing room&quot; costs about $3,500, before the expensive part even starts.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/imYCFKuJqN0</video:player_loc>
       <video:duration>311</video:duration>
-      <video:publication_date>2026-11-25T02:32:54+00:00</video:publication_date>
+      <video:publication_date>2026-11-24T18:32:54-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -42,7 +44,7 @@
       <video:description>Starting a business in your 20s can feel like a race you're already losing. But the fastest-growing new companies in America, the top one in a thousand, are started by founders who are 45 on average.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/V3oBkgzghnw</video:player_loc>
       <video:duration>289</video:duration>
-      <video:publication_date>2026-11-12T19:58:22+00:00</video:publication_date>
+      <video:publication_date>2026-11-12T11:58:22-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -51,7 +53,7 @@
       <video:description>Most people think living paycheck to paycheck is an income problem, so they chase a bigger salary. But nearly half of Americans earning over $100K still live that way, because the number that matters was never your salary.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/eUJ2X8L1vcg</video:player_loc>
       <video:duration>287</video:duration>
-      <video:publication_date>2026-11-07T18:23:43+00:00</video:publication_date>
+      <video:publication_date>2026-11-07T10:23:43-08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <!-- VIDEOS-SITEMAP:END -->
