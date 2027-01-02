@@ -993,7 +993,7 @@ input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 5px 
   .mast { text-align: left; }
   .mast-sub { position: absolute; right: auto; left: calc(max(var(--gutter), (100vw - var(--maxw)) / 2) + var(--mast-size) * 0.92); top: calc(var(--header-h) + 30px + var(--mast-size) * 0.78); text-align: left; }
   .hero__figure { position: absolute; right: max(1vw, calc((100vw - var(--maxw)) / 2 - 40px)); bottom: 0; margin: 0; flex: none; width: var(--bust-w); }
-  .hero__bottom { margin-top: auto; padding: 0 0 56px; background: none; max-width: calc(var(--maxw) + var(--gutter) * 2); }
+  .hero__bottom { margin-top: auto; padding: 0 var(--gutter) 56px; background: none; max-width: calc(var(--maxw) + var(--gutter) * 2); }
   .hero__bottom > * { max-width: 520px; }
   .hero__lede { font-size: 1.16rem; }
   .bubble--hero { left: 66%; top: 6%; font-size: 1.1rem; }
